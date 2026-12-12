@@ -570,3 +570,31 @@ h1,h2,h3,p,li,dd,dt,figcaption,th,td{word-break:auto-phrase;text-wrap:pretty;lin
      「予約前にLINEで相談する」が2行に折れる。 */
   .btnrow--mid.btnrow--two{grid-template-columns:1.1fr 1fr;max-width:640px}
 }
+
+/* ---------- LINE友だち限定・姿勢タイプテストの案内（#gift） ----------
+   日本語は keep-all と <wbr> で、文節の切れ目だけで折り返す。
+   word-break:auto-phrase は iPhone の Safari で効かないので、ここでは頼らない。
+   overflow-wrap は、<wbr> が足りない長い行がはみ出さないための保険。 */
+.jp{word-break:keep-all;overflow-wrap:anywhere}
+
+.ptest{list-style:none;margin:clamp(22px,3vw,30px) 0 0;padding:0;display:grid;gap:10px}
+.ptest li{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 16px;display:grid;grid-template-columns:auto minmax(0,1fr);
+  align-items:baseline;gap:14px}
+.ptest b{font-family:var(--f-en);font-size:14.5px;font-weight:700;
+  color:var(--gold-d);white-space:nowrap;letter-spacing:.02em}
+.ptest span{font-size:13.5px;line-height:1.85;color:var(--ink-2)}
+/* PCは3つ横並び。縦積みにして、見出しと説明を上下に置く。 */
+@media(min-width:720px){
+  .ptest{grid-template-columns:repeat(3,1fr)}
+  .ptest li{grid-template-columns:1fr;gap:5px;padding:16px}
+}
+
+/* 受け取るまでの3手順。番号は緑の丸で、LINEの操作だと分かるようにする。 */
+.steps3{list-style:none;margin:clamp(20px,2.6vw,26px) 0 0;padding:0;
+  display:grid;gap:9px;max-width:420px;margin-inline:auto}
+.steps3 li{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;
+  gap:12px;font-size:14.5px;line-height:1.8;color:var(--ink)}
+.steps3__n{width:24px;height:24px;border-radius:50%;background:var(--line-green);
+  color:#fff;font-family:var(--f-en);font-size:12.5px;font-weight:700;
+  display:grid;place-items:center}
