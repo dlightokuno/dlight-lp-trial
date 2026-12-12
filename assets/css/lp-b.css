@@ -599,17 +599,38 @@ h1,h2,h3,p,li,dd,dt,figcaption,th,td{word-break:auto-phrase;text-wrap:pretty;lin
   color:#fff;font-family:var(--f-en);font-size:12.5px;font-weight:700;
   display:grid;place-items:center}
 
-/* ---------- 姿勢テストの帯（ファーストビュー直後・#gift の先出し）----------
-   本編の前に置くので、高さを出さないこと。スマホでも2行＋ボタンで収める。
-   .btn--line::before が緑の LINE を自動で足すので、文字に LINE と書かない。 */
-.giftbar{background:var(--paper-2);border-block:1px solid var(--line)}
-.giftbar__in{padding-block:clamp(14px,2.2vw,18px);display:grid;gap:12px}
-.giftbar__t{margin:0;font-size:13.5px;line-height:1.75;color:var(--ink-2)}
-.giftbar__t b{display:inline-block;margin-right:8px;padding:2px 8px;border-radius:3px;
-  background:var(--gold-d);color:#fff;font-size:11.5px;letter-spacing:.06em;white-space:nowrap}
-.giftbar__btn{padding:12px 16px;font-size:14px}
+/* ---------- 無料プレゼント：姿勢タイプテスト（#giftcta・FV直後）----------
+   ファーストビューの直後に紺の面を置いて、本編とはっきり切り分けている。
+   一番大きい字は「3分」。やらない理由（お金・手間・写真）を先に消してから
+   ボタンに行かせる並びなので、要素の順番を入れ替えないこと。 */
+.giftcta{background:var(--navy);color:#fff;text-align:center;
+  padding-block:clamp(38px,5.5vw,60px)}
+.giftcta__label{display:inline-block;margin:0 0 14px;padding:5px 14px;border-radius:999px;
+  background:var(--gold-d);color:#fff;font-size:11.5px;font-weight:700;letter-spacing:.08em}
+.giftcta__ttl{margin:0;font-family:var(--f-serif);font-weight:700;color:#fff;
+  font-size:clamp(22px,3.6vw,34px);line-height:1.5;letter-spacing:.03em}
+.giftcta__ttl b{font-family:var(--f-en);font-size:1.5em;font-weight:600;
+  color:var(--sand);letter-spacing:.01em}
+.giftcta__lead{margin:14px 0 0;font-size:14.5px;line-height:1.9;color:rgba(255,255,255,.88)}
+
+/* 軽さを示す3点。スマホでも必ず横3つに並べる（縦に積むと「3つも条件がある」
+   ように見えて、気軽さが消える）。 */
+.giftcta__pts{list-style:none;margin:clamp(20px,3vw,28px) 0 0;padding:0;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.giftcta__pts li{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:12px 6px;display:grid;gap:4px;align-content:start}
+.giftcta__pts b{font-family:var(--f-en);font-size:clamp(15px,2.4vw,19px);font-weight:700;
+  color:var(--sand);letter-spacing:.02em}
+.giftcta__pts span{font-size:11.5px;line-height:1.6;color:rgba(255,255,255,.82)}
+
+.giftcta__act{margin-top:clamp(20px,3vw,26px)}
+/* 紺地では白ボタンだと他のCTAと見分けがつかない。ここだけ緑で塗る。 */
+.giftcta .btn--line{background:var(--line-green);color:#fff;border-color:var(--line-green)}
+.giftcta .btn--line::before{color:#fff}
+.giftcta .btn__sub{color:rgba(255,255,255,.85)}
+.giftcta__note{margin:12px 0 0;font-size:12px;line-height:1.75;color:rgba(255,255,255,.7)}
+
 @media(min-width:720px){
-  .giftbar__in{grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:20px}
-  .giftbar__t{font-size:14.5px}
-  .giftbar__btn{white-space:nowrap}
+  .giftcta__pts{max-width:620px;margin-inline:auto}
+  .giftcta__lead{font-size:15.5px}
 }

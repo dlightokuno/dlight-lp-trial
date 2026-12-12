@@ -37,7 +37,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Old+Mincho:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/lp-b.css?v=20261212b">
+<link rel="stylesheet" href="assets/css/lp-b.css?v=20261212c">
 <noscript><style>[data-reveal]{opacity:1!important;transform:none!important}.acc__a{display:block!important}.mcta{transform:none!important}</style></noscript>
 
 <!-- ============ 構造化データ ============
@@ -168,18 +168,33 @@
   </div>
 </section>
 
-<!-- ============ 姿勢テストの帯（ファーストビュー直後）============
-     下の #gift と同じ特典を、短い帯で先出ししている。
-     ★ここは「読ませる」場所ではなく「ここで降りた人を拾う」場所。
-       節を丸ごとコピーしないこと。共感セクションより先に長い話を
-       置くと、本編の入口が下へ落ちる。見出しもここでは使わない。
-     ★#gift と同じ id を二度書かない。計測は lp_cta= の値で区別する。 -->
-<aside class="giftbar">
-  <div class="wrap wrap--narrow giftbar__in">
-    <p class="giftbar__t jp"><b>LINE友だち限定</b><span>「姿勢」と送ると、<wbr>約3分の<wbr>姿勢タイプテストが<wbr>届きます。</span></p>
-    <a class="btn btn--line giftbar__btn" href="https://lin.ee/v4NK1TV" target="_blank" rel="noopener">姿勢テストを受け取る</a>
+<!-- ============ 無料プレゼント：姿勢タイプテスト（ファーストビュー直後）============
+     下の #gift と同じ特典を、ここで大きく先出ししている。
+     ★狙いは「申し込む」ではなく「やってみようかな」。だから一番大きい字は
+       値段でも店名でもなく「3分」。先に無料・3分・写真を送らないを見せて、
+       やらない理由を消してからボタンを置く順にすること。
+     ★#gift と同じ id を二度書かない。
+     日本語の折り返しは keep-all と <wbr> で固定（.jp）。文言を変えたら
+     <wbr> の位置も直すこと。 -->
+<section class="giftcta">
+  <div class="wrap wrap--narrow">
+    <p class="giftcta__label" data-reveal>LPを見てくださった方へ・無料プレゼント</p>
+    <h2 class="giftcta__ttl jp" data-reveal><b>3分</b>で、<wbr>あなたの<wbr>姿勢タイプが<wbr>分かります。</h2>
+    <p class="giftcta__lead jp" data-reveal>スマホで<wbr>写真を3枚<wbr>撮るだけ。<wbr>公式LINEに<wbr>「姿勢」と<wbr>送ると、<wbr>テストが<wbr>届きます。</p>
+
+    <ul class="giftcta__pts" data-reveal>
+      <li><b>0円</b><span class="jp">無料で<wbr>受けられます</span></li>
+      <li><b>約3分</b><span class="jp">ひとりで<wbr>撮れます</span></li>
+      <li><b>送信なし</b><span class="jp">写真は<wbr>スマホの中だけ</span></li>
+    </ul>
+
+    <!-- ラベルに「LINE」と書かないこと。.btn--line::before が自動で足す。 -->
+    <div class="btnrow btnrow--mid giftcta__act" data-reveal>
+      <a class="btn btn--line" href="https://lin.ee/v4NK1TV" target="_blank" rel="noopener">姿勢テストを受け取る<span class="btn__sub">友だち追加して「姿勢」と送るだけ</span></a>
+    </div>
+    <p class="giftcta__note jp" data-reveal>体験に<wbr>来られなくても<wbr>受けられます。<wbr>勧誘はしません。</p>
   </div>
-</aside>
+</section>
 
 <!-- ============ 悩みへの共感 ============ -->
 <section class="sec sec--white" id="empathy">
@@ -701,7 +716,7 @@
   <a class="btn btn--main" href="https://book.squareup.com/appointments/jqg8slb8u0tfya/location/L7PXPNPQZ5DK2/services/DS5GKGL3V32YYJWJ65FOD5EP" target="_blank" rel="noopener">空き状況を見る</a>
 </div>
 
-<script src="assets/js/analytics.js?v=20261212b" defer></script>
-<script src="assets/js/lp-b.js?v=20261212b" defer></script>
+<script src="assets/js/analytics.js?v=20261212c" defer></script>
+<script src="assets/js/lp-b.js?v=20261212c" defer></script>
 </body>
 </html>
