@@ -605,8 +605,24 @@ h1,h2,h3,p,li,dd,dt,figcaption,th,td{word-break:auto-phrase;text-wrap:pretty;lin
    ボタンに行かせる並びなので、要素の順番を入れ替えないこと。 */
 .giftcta{background:var(--navy);color:#fff;text-align:center;
   padding-block:clamp(38px,5.5vw,60px)}
-.giftcta__label{display:inline-block;margin:0 0 14px;padding:5px 14px;border-radius:999px;
-  background:var(--gold-d);color:#fff;font-size:11.5px;font-weight:700;letter-spacing:.08em}
+/* 見出しの上の「無料プレゼント」。ここは読ませる文ではなく、
+   スクロール中の目を止めるための札。だから
+   「誰へ」を細く小さく、「無料プレゼント」を太く大きく、2段に分ける。
+   ★本文見出し（.giftcta__ttl）より大きくしないこと。札が主役になると、
+     何が手に入るのかが読まれないまま通過される。 */
+.gifthead{margin:0 0 clamp(14px,2.2vw,20px)}
+.gifthead__to{margin:0;font-size:11.5px;letter-spacing:.14em;line-height:1.7;
+  color:rgba(255,255,255,.62)}
+.gifthead__gift{margin:6px 0 0;display:flex;align-items:center;justify-content:center;
+  gap:clamp(10px,2vw,16px);
+  font-family:var(--f-serif);font-weight:700;color:var(--sand);
+  font-size:clamp(19px,3vw,27px);letter-spacing:.16em;line-height:1.3;
+  text-indent:.16em}
+/* 両脇の金の線。文字だけだと札に見えないので、横に伸ばして幅を持たせる。 */
+.gifthead__gift::before,.gifthead__gift::after{content:"";height:1px;flex:1 1 0;
+  max-width:clamp(28px,8vw,72px);
+  background:linear-gradient(90deg,transparent,var(--gold) 55%,var(--gold))}
+.gifthead__gift::after{background:linear-gradient(270deg,transparent,var(--gold) 55%,var(--gold))}
 .giftcta__ttl{margin:0;font-family:var(--f-serif);font-weight:700;color:#fff;
   font-size:clamp(22px,3.6vw,34px);line-height:1.5;letter-spacing:.03em}
 .giftcta__ttl b{font-family:var(--f-en);font-size:1.5em;font-weight:600;
