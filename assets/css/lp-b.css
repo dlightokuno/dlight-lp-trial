@@ -598,3 +598,18 @@ h1,h2,h3,p,li,dd,dt,figcaption,th,td{word-break:auto-phrase;text-wrap:pretty;lin
 .steps3__n{width:24px;height:24px;border-radius:50%;background:var(--line-green);
   color:#fff;font-family:var(--f-en);font-size:12.5px;font-weight:700;
   display:grid;place-items:center}
+
+/* ---------- 姿勢テストの帯（ファーストビュー直後・#gift の先出し）----------
+   本編の前に置くので、高さを出さないこと。スマホでも2行＋ボタンで収める。
+   .btn--line::before が緑の LINE を自動で足すので、文字に LINE と書かない。 */
+.giftbar{background:var(--paper-2);border-block:1px solid var(--line)}
+.giftbar__in{padding-block:clamp(14px,2.2vw,18px);display:grid;gap:12px}
+.giftbar__t{margin:0;font-size:13.5px;line-height:1.75;color:var(--ink-2)}
+.giftbar__t b{display:inline-block;margin-right:8px;padding:2px 8px;border-radius:3px;
+  background:var(--gold-d);color:#fff;font-size:11.5px;letter-spacing:.06em;white-space:nowrap}
+.giftbar__btn{padding:12px 16px;font-size:14px}
+@media(min-width:720px){
+  .giftbar__in{grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:20px}
+  .giftbar__t{font-size:14.5px}
+  .giftbar__btn{white-space:nowrap}
+}
