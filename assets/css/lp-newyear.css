@@ -54,6 +54,7 @@ a{color:inherit}
 .hero__ph figcaption small{display:block;font-weight:400;font-size:9px;color:#e8d9c4}
 .hero__main{position:relative!important;width:100%;aspect-ratio:3/2;box-shadow:0 10px 26px rgba(0,0,0,.4)}
 .hero__s1{left:-6px;bottom:0;width:46%;aspect-ratio:1/1}
+.hero__s1 img{object-position:50% 35%}
 .hero__s1 figcaption{top:auto;bottom:0}
 .hero__s2{right:-6px;bottom:6px;width:44%;aspect-ratio:1/1}
 .hero__s2 img{object-position:50% 45%}
