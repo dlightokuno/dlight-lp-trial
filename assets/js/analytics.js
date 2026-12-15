@@ -65,6 +65,8 @@ var ADS_LABEL_LINE    = 'Y0arCOnuzescEOug1rFE';   // 公式LINEへのリンク
      「どのCTAが予約につながったか」をGA4で分解できなくなる。必ず両方を見ること。
      どれにも当てはまらないときは、囲っている section の id をそのまま使う。 */
   function positionOf(el) {
+    var d = el.closest('[data-pos]');                        // 個別に名前を付けたボタン（例: LINE帯）
+    if (d) return d.getAttribute('data-pos');
     if (el.closest('.mcta'))           return 'mobile_bar';  // スマホ下部の固定バー
     if (el.closest('.header, .hd'))    return 'header';      // ヘッダー
     if (el.closest('.hero, .fv'))      return 'hero';        // メインビジュアル
@@ -114,6 +116,8 @@ var ADS_LABEL_LINE    = 'Y0arCOnuzescEOug1rFE';   // 公式LINEへのリンク
     } else if (href.indexOf('lin.ee') > -1) {
       gtag('event', 'line_click', params);
       adsConversion(ADS_LABEL_LINE);
+    } else if (href === '#ptest') {
+      gtag('event', 'gift_bar_click', params);   // 最上部のLINE帯（3大特典へ移動）
     } else if (href.indexOf('instagram.com') > -1) {
       gtag('event', 'instagram_click', params);
     } else if (href.indexOf('mailto:') === 0) {
