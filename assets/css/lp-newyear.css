@@ -252,3 +252,15 @@ a{color:inherit}
 .lbar__t{font-size:clamp(14px,3.8vw,18px);font-weight:700}
 .lbar__t b{font-size:1.25em;color:#fff3a8;margin:0 .1em;background:linear-gradient(transparent 62%,rgba(0,0,0,.25) 62%)}
 .lbar__b{font-size:12px;font-weight:700;background:#fff;color:#06873b;padding:3px 12px;border-radius:20px;white-space:nowrap}
+
+/* アクセス */
+.access .wrap{max-width:720px;text-align:center}
+.access__st{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.access__st li{padding:16px 6px;background:var(--paper);border:1px solid #e0cfa3}
+.access__st span{display:block;font-weight:700}
+.access__st b{display:block;font-family:var(--mincho);font-size:clamp(24px,7vw,34px);color:var(--wine);line-height:1.4}
+.access__st em{font-style:normal;font-size:14px;color:var(--mute)}
+.access__ad{margin-top:20px;font-size:15px;line-height:1.9}
+.access__map{display:block;width:100%;height:340px;border:1px solid #e0cfa3;margin-top:18px}
+.access__link{margin-top:12px}
+.access__link a{color:var(--wine);font-weight:700}
