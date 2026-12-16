@@ -264,3 +264,12 @@ a{color:inherit}
 .access__map{display:block;width:100%;height:340px;border:1px solid #e0cfa3;margin-top:18px}
 .access__link{margin-top:12px}
 .access__link a{color:var(--wine);font-weight:700}
+
+/* 3大特典の緑帯はヘッダー内に置き、スクロールしても上に固定 */
+.hd .lbar{flex-wrap:nowrap;gap:8px;padding:7px 10px}
+.hd .lbar__t{font-size:clamp(13px,3.6vw,18px)}
+html{scroll-padding-top:44px}
+@media (max-width:480px){
+  .hd .lbar__b{display:none}
+  .hd .lbar__t::after{content:" ▼";font-size:11px}
+}
